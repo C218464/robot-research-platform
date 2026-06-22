@@ -1,0 +1,2 @@
+episode_id,task_id,robot_id,scene_id,success,split,video_front,notes
+demo_000001,pick_cube_to_bowl,so101_follower_01,desktop_scene_01,true,train,data/raw/demo_000001/front.mp4,first demo

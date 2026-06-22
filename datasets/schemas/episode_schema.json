@@ -1,0 +1,17 @@
+{
+  "episode_id": "pick_cube_000001",
+  "robot_id": "so101_follower_01",
+  "scene_id": "desktop_scene_01",
+  "task_id": "pick_cube_to_bowl",
+  "language_instruction": "Pick up the cube and place it into the bowl.",
+  "fps": 30,
+  "success": true,
+  "observations": {
+    "images.front": "videos/front.mp4",
+    "images.wrist": "videos/wrist.mp4",
+    "state": "data/state.parquet"
+  },
+  "actions": "data/actions.parquet",
+  "calibration": "meta/calibration.json",
+  "annotations": "meta/annotations.jsonl"
+}
